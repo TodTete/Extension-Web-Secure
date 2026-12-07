@@ -51,7 +51,7 @@ document.getElementById('analyze-btn').addEventListener('click', async () => {
   resultText.textContent = "Analizando...";
   resultText.style.color = "#333";
 
-  const apiKey = "AIzaSyBDxjcMNrl3_EzpGQwFi1q2H5p22T9B2zo";
+  const apiKey = "VALUE-YOUR";
   const endpoint = `https://safebrowsing.googleapis.com/v4/threatMatches:find?key=${apiKey}`;
 
   const body = {
