@@ -1,5 +1,5 @@
 async function verificarSitioConGoogleSafeBrowsing(url) {
-    const apiKey = "AIzaSyBDxjcMNrl3_EzpGQwFi1q2H5p22T9B2zo"; // Ponga su API key real
+    const apiKey = "YOUR-VALUE"; // Ponga su API key real
     const endpoint = `https://safebrowsing.googleapis.com/v4/threatMatches:find?key=${apiKey}`;
 
     const body = {
